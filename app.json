@@ -5,8 +5,7 @@
   "iconURL": "https://i.imgur.com/2je6fH0.png",
   "sourceURL": "https://raw.githubusercontent.com/tawfeq3/Plus/main/app.json",
   "apps": [
-   {
-      
+   {  
       "name": "HUDURI",
       "bundleIdentifier": "com.t2.AvailoHader",
       "developerName": "Plus Store",
