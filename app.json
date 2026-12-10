@@ -6,21 +6,7 @@
   "sourceURL": "https://raw.githubusercontent.com/tawfeq3/Plus/main/app.json",
   "apps": [
    {
-      "name": "HUDURI",
-      "bundleIdentifier": "com.t2.AvailoHader",
-      "developerName": "Plus Store",
-      "version": "8.3",
-      "screenshotURLs": ["https://files.catbox.moe/njlpji.jpg"],
-      "versionDate": "2026-01-14T00:00:00+03:00",
-      "downloadURL": "https://files.catbox.moe/hj2kkp.ipa",
-      "localizedDescription": " حضوري مع أداة تغيير الموقع\n 1- اضغط ب 3 اصابع 10 ثواني لتفعيل الأداة \n2-يتم تحديد الموقع من الخريطه \n3-تفعيل التذبذب من إعدادات الأداة   ",
-      "iconURL": "https://raw.githubusercontent.com/tawfeq3/Plus/main/icons/hud.png",
-      "tintColor": "5865F2",
-      "isLanZouCloud": 0,
-      "size": 16043213,
-      "type": 1
-    },
-    {
+      
       "name": "HUDURI",
       "bundleIdentifier": "com.t2.AvailoHader",
       "developerName": "Plus Store",
@@ -28,7 +14,7 @@
       "screenshotURLs": ["https://files.catbox.moe/n6zps5.jpg"],
       "versionDate": "2026-01-14T00:00:00+03:00",
       "downloadURL": "https://files.catbox.moe/40ja82.ipa",
-      "localizedDescription": " حضوري مع أداة تغيير الموقع\n 1-اضغط ب 3 اصابع لمدة 10 ثواني لتفعيل الأداة \n2-حديد الموقع من الخريطه \n3-فعل التذبذب من إعدادات الأداة ",
+      "localizedDescription": " حضوري مع أداة تغيير الموقع\n 1-اضغط ب 3 اصابع لمدة 10 ثواني لتفعيل الأداة \n2-حدد الموقع من الخريطه \n3-فعل التذبذب من إعدادات الأداة ",
       "iconURL": "https://raw.githubusercontent.com/tawfeq3/Plus/main/icons/hud.png",
       "tintColor": "5865F2",
       "isLanZouCloud": 0,
